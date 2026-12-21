@@ -28,7 +28,6 @@ Figura 3 :
  * @author Valeria Agreda y Doménica Guamán
  * @version 1.0
  */
-
 public class  Ejercicio01_Figuras {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
